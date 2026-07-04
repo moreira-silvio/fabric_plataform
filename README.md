@@ -1,17 +1,54 @@
 # Fabric Platform
 
-Projeto de estudos para Hyperledger Fabric.
+Uma plataforma modular para estudos e desenvolvimento com **Hyperledger Fabric**, construída com Docker e focada em ambientes reproduzíveis.
 
-Objetivos
+## Objetivos
 
-- Construção de imagens Docker reutilizáveis
-- Ambiente totalmente parametrizado
-- Estrutura modular
-- Estudos sobre Fabric 3.x
-- Aplicações Java
-- Aplicações Node
-- Aplicações Go
+- Ambiente 100% conteinerizado
+- Construção modular das imagens
+- Separação entre infraestrutura e aplicações
+- Compatibilidade com Windows, Linux e macOS
+- Suporte ao Hyperledger Fabric 3.x
+- Documentação completa em português
 
-Versão
+## Estrutura do projeto
 
-0.1.0
+```text
+fabric-platform/
+├── applications/
+├── assets/
+├── chaincode/
+├── config/
+├── docker/
+├── docs/
+├── logs/
+├── monitoring/
+├── network/
+├── organizations/
+├── scripts/
+├── templates/
+├── tests/
+└── workspace/
+```
+
+## Documentação
+
+A documentação está organizada em:
+
+- `docs/architecture`
+- `docs/development`
+- `docs/images`
+- `docs/network`
+- `docs/applications`
+
+## Pré-requisitos
+
+- Docker Desktop
+- Git
+- PowerShell 7+ (Windows) ou Bash (Linux/macOS)
+
+## Status
+
+Versão atual: **0.1.0**
+
+Projeto em construção.
