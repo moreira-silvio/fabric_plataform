@@ -1,0 +1,27 @@
+services:
+
+  fabric-base:
+
+    image: fabric-base:latest
+
+    container_name: fabric-base
+
+    build:
+
+      context: .
+
+      dockerfile: docker/base/Dockerfile
+
+    env_file:
+
+      - .env
+
+    volumes:
+
+      - ./workspace:/workspace
+
+      - ./logs:/logs
+
+    tty: true
+
+    stdin_open: true
